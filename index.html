@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODO LIST</title>
+    <link rel="shortcut icon" href="https://png.pngtree.com/png-clipart/20221230/original/pngtree-simple-to-do-list-icon-design-vector-png-image_8832876.png" type="image/x-icon">
+    <!-- tailwindcss -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="./script.js"></script>
+</head>
+<body class="bg-fuchsia-200">
+    <div class="flex ">
+  <div class="w-2/5 p-30">
+    <img src="https://png.pngtree.com/png-clipart/20230906/ourmid/pngtree-to-do-list-paper-png-image_9695913.png" alt="">
+  </div>
+  <div class="w-3/5 p-30">
+    <p class="text-4xl fw-bold text-center text-fuchsia-800">My ToDo List</p>
+    
+<form class="flex items-center max-w-sm mx-auto mt-6">   
+  
+    <div class="relative w-full">
+        <div class="absolute inset-y-0 start-0 flex items-center ps-3 pointer-events-none">
+            <img src="https://png.pngtree.com/png-clipart/20221230/original/pngtree-simple-to-do-list-icon-design-vector-png-image_8832876.png" width="20px" alt="">
+        </div>
+        <input id="taskInput" type="text" id="simple-search" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full ps-10 p-2.5 " placeholder="Enter your list" required />
+    </div>
+    <button onclick="addTask()"  type="button" class=" ms-2 text-sm font-medium text-white  rounded-lg  ">
+        <img src="https://cdn3d.iconscout.com/3d/premium/thumb/add-6332692-5209363.png" width="50px"  alt="">
+    </button>
+</form>
+
+<ul id="taskList">
+   
+</ul>
+
+  </div>
+</div>
+</body>
+</html>
